@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bswb4copvc6vq"]
+
+[node name="Stage1" type="Node2D" unique_id=1435320161]
+
+[node name="tanah" type="TileMapLayer" parent="." unique_id=661484235]
